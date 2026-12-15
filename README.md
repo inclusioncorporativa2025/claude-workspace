@@ -1,0 +1,1 @@
+Configuración común de Claude Code para el equipo: CLAUDE.md con las convenciones, el stack y las reglas de seguridad y SQL, más las skills reutilizables en .claude/skills/. Cada app puede añadir su propio CLAUDE.md con lo específico.
